@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+sample_id,SAMPLE-0001,Synthetic sample identifier; preserve as text
+timestamp,2026-01-01T08:00:00Z,ISO date/time in UTC
+sensor,voltage,Sensor type
+value,42,Numeric sensor reading; practice data
+threshold,60,Numeric comparison threshold; treated as upper limit for this exercise
+status,open,Status label supplied with the record

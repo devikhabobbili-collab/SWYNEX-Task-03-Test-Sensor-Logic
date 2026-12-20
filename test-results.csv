@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Complete record; 42 <= 60,SAMPLE-0001: required fields present; 42 <= 60; VALID,PASS,evidence/validation-run.txt#T01
+T02,Missing or empty input,Blank required value is detected and not replaced,Synthetic TEST-MISSING-001 has blank value; MISSING_REQUIRED_FIELD:value; FLAGGED,PASS,evidence/validation-run.txt#T02
+T03,Constraint violation,71 > 56 is detected and flagged,SAMPLE-0003: THRESHOLD_EXCEEDED; FLAGGED,PASS,evidence/validation-run.txt#T03

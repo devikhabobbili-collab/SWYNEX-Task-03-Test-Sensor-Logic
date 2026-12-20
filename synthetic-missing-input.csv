@@ -1,0 +1,2 @@
+sample_id,timestamp,sensor,value,threshold,status
+TEST-MISSING-001,2026-01-01T09:00:00Z,current,,57,open

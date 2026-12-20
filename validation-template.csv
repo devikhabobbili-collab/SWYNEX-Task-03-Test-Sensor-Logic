@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Complete record; value does not exceed threshold,,,
+T02,Missing or empty input,Missing required value is detected and flagged; not replaced,,,
+T03,Constraint violation,Value greater than threshold is detected and flagged,,,
